@@ -2,6 +2,9 @@
 
 A lightweight Python script that scans Matplotlib to generate a **single-file, offline-ready (/host online) HTML cheat sheet**.
 
+**It is already hosted on : https://paraskoundal.com/funProjects/pltSearch.html**
+
+
 It indexes every function, class, and parameter available, creating a searchable dashboard with "Direct Documentation" links that automatically validate themselves.
 
 ## Features
